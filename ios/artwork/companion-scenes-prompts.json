@@ -1,0 +1,60 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "assets": [
+    {
+      "animal": "cat",
+      "scene": "archive",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-cat.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy kitten, pale ginger forehead stripes, pointy ears, sage-green scarf, curled tail. Action: Sitting beside a small tidy stack of two pastel folders, holding one open folder with both front paws, attentively looking at the papers. Papers show only two faint lines, no numbers or charts. This is a companion organizing personal records, not a doctor; no medical costume or tools. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: sage green; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    },
+    {
+      "animal": "cat",
+      "scene": "rest",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-cat.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy kitten, pale ginger forehead stripes, pointy ears, sage-green scarf, curled tail. Action: Curled comfortably on a small soft cushion in its theme color, eyes gently closed, paws tucked in, relaxed peaceful pose. No diary, no folder, no floating sleep letters. Companion quietly resting, not sick or injured. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: sage green; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    },
+    {
+      "animal": "cat",
+      "scene": "complete",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-cat.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy kitten, pale ginger forehead stripes, pointy ears, sage-green scarf, curled tail. Action: Sitting upright with a small closed diary beside its feet, raising one front paw in a gentle high-five, smiling warmly. One tiny four-point sparkle near the paw. Calm encouragement after saving a journal record, no trophy, no confetti. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: sage green; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    },
+    {
+      "animal": "rabbit",
+      "scene": "archive",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-rabbit.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy bunny with long ears, mist-blue bow beside one ear and long furry oval feet. Action: Sitting beside a small tidy stack of two pastel folders, holding one open folder with both front paws, attentively looking at the papers. Papers show only two faint lines, no numbers or charts. This is a companion organizing personal records, not a doctor; no medical costume or tools. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: mist blue; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    },
+    {
+      "animal": "rabbit",
+      "scene": "rest",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-rabbit.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy bunny with long ears, mist-blue bow beside one ear and long furry oval feet. Action: Curled comfortably on a small soft cushion in its theme color, eyes gently closed, paws tucked in, relaxed peaceful pose. No diary, no folder, no floating sleep letters. Companion quietly resting, not sick or injured. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: mist blue; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    },
+    {
+      "animal": "rabbit",
+      "scene": "complete",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-rabbit.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy bunny with long ears, mist-blue bow beside one ear and long furry oval feet. Action: Sitting upright with a small closed diary beside its feet, raising one front paw in a gentle high-five, smiling warmly. One tiny four-point sparkle near the paw. Calm encouragement after saving a journal record, no trophy, no confetti. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: mist blue; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    },
+    {
+      "animal": "dog",
+      "scene": "archive",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-dog.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy puppy, apricot floppy ears, yellow daisy bandana, rounded paws and fluffy curved tail. Action: Sitting beside a small tidy stack of two pastel folders, holding one open folder with both front paws, attentively looking at the papers. Papers show only two faint lines, no numbers or charts. This is a companion organizing personal records, not a doctor; no medical costume or tools. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: cream apricot and honey yellow; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    },
+    {
+      "animal": "dog",
+      "scene": "rest",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-dog.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy puppy, apricot floppy ears, yellow daisy bandana, rounded paws and fluffy curved tail. Action: Curled comfortably on a small soft cushion in its theme color, eyes gently closed, paws tucked in, relaxed peaceful pose. No diary, no folder, no floating sleep letters. Companion quietly resting, not sick or injured. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: cream apricot and honey yellow; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    },
+    {
+      "animal": "dog",
+      "scene": "complete",
+      "reference": "/Users/markqin/Github/dyj/ios/DIEHealth/Assets.xcassets/companion-dog.imageset/companion.png",
+      "prompt": "Use case: illustration-story. New standalone transparent illustration for a gentle health journal app. Attached image is character and style reference only; create a distinctly NEW pose. Character: ivory fluffy puppy, apricot floppy ears, yellow daisy bandana, rounded paws and fluffy curved tail. Action: Sitting upright with a small closed diary beside its feet, raising one front paw in a gentle high-five, smiling warmly. One tiny four-point sparkle near the paw. Calm encouragement after saving a journal record, no trophy, no confetti. Preserve the original warm brown pencil outlines, soft colored-pencil and watercolor texture, big readable friendly face and ivory fur. Accent palette: cream apricot and honey yellow; subtle cheek blush only. Single character, no extra animals. Compact centered full-body silhouette with all ears, tail and paws fully inside canvas and generous 8 percent clear margin. Landscape 3:2 composition, readable at small app-card size. Truly transparent background and clean alpha, no background scene, no glow, no vignette or opaque rectangle. No text, letters, logos or watermark."
+    }
+  ]
+}

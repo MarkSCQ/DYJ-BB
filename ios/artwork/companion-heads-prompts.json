@@ -1,0 +1,18 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "assets": [
+    {
+      "animal": "cat",
+      "prompt": "Create one premium hand-drawn animal FACE PORTRAIT icon for an existing health journal app. Attached image is the exact character and illustration style reference. Keep this cat's identity, ear shape, ivory fur, warm brown soft pencil outlines, fine colored-pencil/watercolor fur texture and gentle round dark eyes. CLOSE-UP HEAD ONLY, not full body: face and both ears with a tiny neck edge, no paws or body, no objects, no flowers, no hearts, no badge or container. Ivory kitten with pale ginger forehead stripes, pointed ears and short delicate whiskers. Soft natural smile, subtle blush, refined storybook rendering matching reference, NOT a thick uniform vector line icon or geometric emoji. Compact square composition, centered face fills 85 percent with all ears contained, legible eyes/nose at 32pt. Transparent background with clean alpha, no glow, no vignette, no shadow field, no text, no border. Single portrait."
+    },
+    {
+      "animal": "rabbit",
+      "prompt": "Create one premium hand-drawn animal FACE PORTRAIT icon for an existing health journal app. Attached image is the exact character and illustration style reference. Keep this rabbit's identity, ear shape, ivory fur, warm brown soft pencil outlines, fine colored-pencil/watercolor fur texture and gentle round dark eyes. CLOSE-UP HEAD ONLY, not full body: face and both ears with a tiny neck edge, no paws or body, no objects, no flowers, no hearts, no badge or container. Ivory bunny with long ears and its small mist-blue bow; ears must be fully visible. Soft natural smile, subtle blush, refined storybook rendering matching reference, NOT a thick uniform vector line icon or geometric emoji. Compact square composition, centered face fills 85 percent with all ears contained, legible eyes/nose at 32pt. Transparent background with clean alpha, no glow, no vignette, no shadow field, no text, no border. Single portrait."
+    },
+    {
+      "animal": "dog",
+      "prompt": "Create one premium hand-drawn animal FACE PORTRAIT icon for an existing health journal app. Attached image is the exact character and illustration style reference. Keep this dog's identity, ear shape, ivory fur, warm brown soft pencil outlines, fine colored-pencil/watercolor fur texture and gentle round dark eyes. CLOSE-UP HEAD ONLY, not full body: face and both ears with a tiny neck edge, no paws or body, no objects, no flowers, no hearts, no badge or container. Ivory puppy with soft apricot floppy ears and fluffy crown; generous rounded cheek silhouette. Soft natural smile, subtle blush, refined storybook rendering matching reference, NOT a thick uniform vector line icon or geometric emoji. Compact square composition, centered face fills 85 percent with all ears contained, legible eyes/nose at 32pt. Transparent background with clean alpha, no glow, no vignette, no shadow field, no text, no border. Single portrait."
+    }
+  ]
+}
